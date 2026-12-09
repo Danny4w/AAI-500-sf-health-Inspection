@@ -2,7 +2,7 @@
 
 This repository contains a data science and machine learning project focused on San Francisco health inspections. The goal is to predict whether a food establishment will pass or fail an inspection and to rank upcoming inspections by risk so that higher-risk facilities can be prioritized.
 
-## Project Overview.
+## Project Overview
 
 The workflow includes:
 
