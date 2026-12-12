@@ -1,4 +1,6 @@
-# San Francisco Health Inspection Analytics
+# AAI-500 SF Health Inspection Analytics
+
+<img width="96%" height="265" alt="San Francisco Health Inspection Analytics" src="https://github.com/user-attachments/assets/9f1e7bff-2d3d-44bd-8abb-da3745762148">
 
 This repository contains a data science and machine learning project focused on San Francisco health inspections. The goal is to predict whether a food establishment will pass or fail an inspection and to rank upcoming inspections by risk so that higher-risk facilities can be prioritized.
 
