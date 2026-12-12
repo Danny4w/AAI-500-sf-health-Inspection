@@ -2,19 +2,9 @@
 
 <img width="96%" height="265" alt="San Francisco Health Inspection Analytics" src="https://github.com/user-attachments/assets/9f1e7bff-2d3d-44bd-8abb-da3745762148">
 
-This project explores how machine learning can help San Francisco take a more proactive approach to food safety. Using historical health inspection data, we examine patterns across facility types, neighborhoods, and inspection categories to identify factors associated with unfavorable outcomes. We then evaluate multiple machine learning models to predict whether a food establishment will pass or fail an inspection. The best-performing model assigns a risk score to each upcoming inspection, ranking establishments from highest to lowest risk of failure to help public health officials determine where to focus their inspection efforts.
 ## Project Overview
 
-The workflow includes:
-
-- Loading and cleaning raw inspection data
-- Engineering categorical features relevant to inspection outcomes
-- Training and comparing baseline classification models
-- Evaluating model performance using precision, recall, and average precision
-- Saving the best-performing model
-- Generating a risk-priority list for simulated upcoming inspections
-
-This project is structured around a reproducible pipeline in the `src/` directory and uses a cleaned dataset saved under `data/`.
+This project explores how machine learning can help San Francisco take a more proactive approach to food safety. Using historical health inspection data, we examine patterns across facility types, neighborhoods, and inspection categories to identify factors associated with unfavorable outcomes. We then evaluate multiple machine learning models to predict whether a food establishment will pass or fail an inspection. The best-performing model assigns a risk score to each upcoming inspection, ranking establishments from highest to lowest risk of failure to help public health officials determine where to focus their inspection efforts.
 
 ## Repository Structure
 
@@ -44,6 +34,16 @@ AAI-500-sf-health-Inspection/
 └── models/
     └── best_model.pkl
 ```
+The workflow includes:
+
+- Loading and cleaning raw inspection data
+- Engineering categorical features relevant to inspection outcomes
+- Training and comparing baseline classification models
+- Evaluating model performance using precision, recall, and average precision
+- Saving the best-performing model
+- Generating a risk-priority list for simulated upcoming inspections
+
+This project is structured around a reproducible pipeline in the `src/` directory and uses a cleaned dataset saved under `data/`. 
 
 ## Dataset
 
