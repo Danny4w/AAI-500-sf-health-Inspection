@@ -2,8 +2,7 @@
 
 <img width="96%" height="265" alt="San Francisco Health Inspection Analytics" src="https://github.com/user-attachments/assets/9f1e7bff-2d3d-44bd-8abb-da3745762148">
 
-This repository contains a data science and machine learning project focused on San Francisco health inspections. The goal is to predict whether a food establishment will pass or fail an inspection and to rank upcoming inspections by risk so that higher-risk facilities can be prioritized.
-
+This project explores how machine learning can help San Francisco take a more proactive approach to food safety. Using historical health inspection data, we examine patterns across facility types, neighborhoods, and inspection categories to identify factors associated with unfavorable outcomes. We then evaluate multiple machine learning models to predict whether a food establishment will pass or fail an inspection. The best-performing model assigns a risk score to each upcoming inspection, ranking establishments from highest to lowest risk of failure to help public health officials determine where to focus their inspection efforts.
 ## Project Overview
 
 The workflow includes:
